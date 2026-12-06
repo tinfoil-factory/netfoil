@@ -170,6 +170,7 @@ func applySystemCallFilter(filter bool, hermetic bool) error {
 			unix.SYS_GETPID,
 			unix.SYS_GETRANDOM,
 			unix.SYS_GETTID,
+			unix.SYS_MUNMAP,
 			unix.SYS_NANOSLEEP,
 			unix.SYS_EXIT,
 			unix.SYS_EXIT_GROUP,
